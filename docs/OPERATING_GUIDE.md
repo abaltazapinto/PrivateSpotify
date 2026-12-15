@@ -1,5 +1,7 @@
 # PrivateSpotify — ChatGPT Operating Guide
 
+**Update 2026-12-15:** For the validated Debian/Nextcloud/Jamendo batch import, follow [debian-jamendo-navidrome.md](debian-jamendo-navidrome.md). The old Tailscale IP is obsolete; obtain the current IP via `tailscale status`. For acquisition planning, compare the original Spotify list and `inventory/wishlist.md` with a fresh server inventory.
+
 Use this guide whenever André uploads/sends a screenshot showing a newly downloaded music file the downloaded music is always in the HOME directory, MP4 file, audio file, terminal output, or Navidrome state.
 
 The goal is to guide André through a clean, repeatable pipeline:
@@ -54,7 +56,7 @@ This is the real Navidrome music library.
 ### Navidrome access
 
 ```text
-http://100.70.175.106:4533
+http://PI_TAILSCALE_IP:4533
 ```
 
 The IP is accessed through the private/VPN network.
@@ -362,13 +364,13 @@ mkdir -p ~/Music/PrivateSpotify/library/ready/"Ana Carla Maza"/"Caribe" && mv "A
 Run on **Desktop**.
 
 ```bash
-scp -r ~/Music/PrivateSpotify/library/ready/"Artist" abaltaza@100.70.175.106:/srv/music/
+scp -r ~/Music/PrivateSpotify/library/ready/"Artist" abaltaza@PI_TAILSCALE_IP:/srv/music/
 ```
 
 Example:
 
 ```bash
-scp -r ~/Music/PrivateSpotify/library/ready/"Buena Vista Social Club" abaltaza@100.70.175.106:/srv/music/
+scp -r ~/Music/PrivateSpotify/library/ready/"Buena Vista Social Club" abaltaza@PI_TAILSCALE_IP:/srv/music/
 ```
 
 ---
@@ -403,7 +405,7 @@ Do not check `~/Music` on the Raspberry Pi. That is not the Navidrome library.
 Open:
 
 ```text
-http://100.70.175.106:4533
+http://PI_TAILSCALE_IP:4533
 ```
 
 Click:
