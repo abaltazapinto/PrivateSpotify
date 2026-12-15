@@ -75,11 +75,11 @@ Limitações: SHA-256 deteta igualdade byte a byte, não gravações equivalente
 
 Abrir http://<IP-Tailscale>:4533, atualizar interface e consultar Albums > Recently Added. Se necessário, executar scan da biblioteca. Em Songs, selecionar as faixas e usar Add to Playlist na playlist existente; evitar playlists com nomes duplicados. A pasta de género não cria automaticamente uma playlist. Sem tag album, Navidrome pode apresentar Unknown Album apesar da pasta Singles.
 
-O inventário real deve ser gerado a partir de /srv/music via SSH, não a partir da lista de desejos ou de ready. A lista original do Spotify é inventory/My Spotify Library.txt. O catálogo do servidor é inventory/navidrome_current_files.txt. Ver docs/git_inventory_workflow.md. Atualizar o catálogo antes de selecionar mais músicas.
+O inventário real deve ser gerado a partir de /srv/music via SSH, não a partir da lista de desejos ou de ready. A lista original do Spotify é inventory/My Spotify Library.txt. O catálogo do servidor é inventory/navidrome_current_files.txt. Ver [comando de inventário](git_inventory_workflow.md#comando-importante--consultar-o-inventário-real). Atualizar o catálogo antes de selecionar mais músicas.
 
 ## Pendentes
 
-- Reconciliar catálogo com o servidor e playlist.
+- Catálogo reconciliado com o servidor em 2026-12-15: 37 ficheiros. Falta reconciliar a composição exata da playlist.
 - Atualizar configuração local com o novo IP.
 - Criar import-music.sh com manifesto persistente, validação, recuperação e testes.
 - Avaliar playlists M3U automáticas; ainda não implementadas.
