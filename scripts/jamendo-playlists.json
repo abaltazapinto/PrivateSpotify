@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Ambient & Relaxation",
+    "create": true,
+    "tracks": [
+      ["ArtSound", "Atmosphere"],
+      ["Ashot_Danielyan_Composer", "Sunshine In Bali (Meditative Relaxing)"],
+      ["Mickael Huchet", "Resonnance"],
+      ["Sergey Gulevich", "Beautiful Lounge"],
+      ["Sergo Wind", "So good on a cold evening."],
+      ["So Far As I Know", "l'espérance"],
+      ["The Mind Orchestra", "Enchanters Nightshade"]
+    ]
+  },
+  {
+    "name": "Piano & Cinematic",
+    "create": false,
+    "tracks": [
+      ["Alex Davletshin", "Prelude in C"],
+      ["Daniel Bautista", "Capricerie No. 5 (Bach, Paganini)"]
+    ]
+  }
+]
